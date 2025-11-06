@@ -1,0 +1,26 @@
+//Declaracion de arreglos
+/*
+Tipo de datos 
+Number
+String
+Boolean
+null
+undefined
+Tipod de dato compuestos
+object
+Array
+Function
+*/
+
+function Datosarreglos() {
+    let datos=[3,7,9,3,2];
+    let suma=datos
+    for(i=0;i<datos.length;i++){
+        if((datos[i])%2===0);
+            suma+=datos[i];
+        
+        //console.log(`La posicion es ${i} y el valor es ${datos[i]}`)
+}
+console.log(`la suma de los arreglo: ${suma}`);
+}
+Datosarreglos();
